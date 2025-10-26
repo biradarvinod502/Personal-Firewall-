@@ -17,11 +17,3 @@ A **lightweight personal firewall** built in Python using **Scapy** and **Tkinte
 - Configurable **rules.json** file for persistent rules
 
 ---
-
-## Installation
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/<your-username>/personal-firewall.git
-cd personal-firewall
